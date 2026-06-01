@@ -1,0 +1,14 @@
+# PATH Guard configuration, read by bin/path-guard.sh.
+version: 1
+
+profile: ~/.profile
+
+dry_run: true
+strict: false
+warn_missing: true
+max_entries: 64
+
+ignore_patterns:
+  - /tmp/*
+  - "*/.cache/*"
+  - "*/.npm/*"
