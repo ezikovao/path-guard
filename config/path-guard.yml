@@ -1,13 +1,16 @@
 # PATH Guard configuration, read by bin/path-guard.sh.
 version: 1
 
+# Target file for the managed block when --output is not passed.
 profile: ~/.profile
 
+# Report only until the output looks right.
 dry_run: true
 strict: false
 warn_missing: true
 max_entries: 64
 
+# Entries matching these globs are dropped before deduplication.
 ignore_patterns:
   - /tmp/*
   - "*/.cache/*"
