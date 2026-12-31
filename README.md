@@ -12,4 +12,5 @@ The printed block is what you paste into `~/.profile`; drop `--dry-run` and add
 `--output ~/.profile` once it looks right.
 
 Exit codes: `0` clean, `1` usage error, `2` missing directories, `3` duplicates.
+Pass `--quiet` when the script runs from cron and only warnings are wanted.
 Tests: `bash tests/run-tests.sh`.
